@@ -22,3 +22,5 @@ This describes some of the MSBuild variables that are used when building Droid E
 | The path where the artifacts are created |
 | **CI_PROJECT_PATH** | <code>string</code> | <code>&lt;ProjectRoot&gt;</code> |
 | Where the repository is cloned to. |
+| **CI_BUILD_CONDITION** | <code>string</code> | <code>Local</code> |
+| Indicates what triggered the build: <ul><li>Local</li><li>Scheduled</li><li>Forced</li><li>Rebuild</li><li>Tag</li><li>PullRequest</li></ul> |
