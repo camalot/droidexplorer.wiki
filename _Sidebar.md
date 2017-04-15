@@ -3,7 +3,7 @@
 
 ---
 [FAQ](FAQ)  
-[Features](FAQ)  
-[Screenshots](FAQ)  
-[Ask For Help]()  
-[ABEX File Format]()  
+[Features](Features)  
+[Screenshots](Screenshots)  
+[Ask For Help](Ask-For-Help)  
+[ABEX File Format](ABEX-File-Format)  
