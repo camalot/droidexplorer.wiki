@@ -7,3 +7,7 @@
 [Screenshots](Screenshots)  
 [Ask For Help](Ask-For-Help)  
 [ABEX File Format](ABEX-File-Format)  
+
+---
+
+[Build Variables](Build-Variables)

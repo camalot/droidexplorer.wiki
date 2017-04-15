@@ -3,11 +3,11 @@ Droid Explorer will support the Android Backup (.ab) file format. But I also men
 
 
 ```
-ENHANCED ANDROID BACKUP\n
-	[DEVICE ID]\n
-	[Droid Explorer Version]\n
-	[ABEX Version]\n
-	$$$ ENHANCED ANDROID BACKUP $$$\n
+  ENHANCED ANDROID BACKUP\n
+  [DEVICE ID]\n
+  [Droid Explorer Version]\n
+  [ABEX Version]\n
+  $$$ ENHANCED ANDROID BACKUP $$$\n
 ```
 The first line is the Magic line. Next is the Device ID that the backup is tied to. This is value is a string. If the device is not connected, then an error message should be displayed notifying the user that the backup is tied to a specific device and that
  device could not be found. Next is the version of Droid Explorer (or the application that created the ABEX). This value is a string. Next is the Specification Version of ABEX (Current = 1). This value is an integer. The final line is an indicator showing the
