@@ -7,5 +7,3 @@ These will take users to the [Android Enthusiasts](http://android.stackexchange/
 Questions asked about Droid Explorer must have the **_[droidexplorer](http://android.stackexchange.com/tags/droidexplorer/info)_** tag. Additionally, question must follow the rules and format of [Android Enthusiasts](http://android.stackexchange.com/help/how-to-ask).
 
 I hope this will allow questions to be answered faster, by a larger community, and be easily searchable so if there is already someone that had a problem, the question doesn't have to be asked again.
-
-When this feature launches (0.9.0.0) I will be disabling the discussions tab here.
