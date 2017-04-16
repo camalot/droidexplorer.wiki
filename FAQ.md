@@ -34,3 +34,13 @@ A. Any rooted device that has busybox is basically supported by Droid Explorer. 
 ![Application Blocked by Java Security](http://i.imgur.com/TrL48at.png)
 
 **A.** See [When launching the Screencast tool I receive a message "Application Blocked by Java Security"](http://android.stackexchange.com/questions/122737/when-launching-the-screencast-tool-i-receive-a-message-application-blocked-by-j/122738#122738).
+
+
+**Q. Where can I get help?**
+
+**A.** If you are having an issue that you need help with:
+Ask a question over on [Android Enthusiasts](http://android.stackexchange.com/). Make sure to tag your question with
+[DroidExplorer](http://android.stackexchange.com/questions/tagged/droidexplorer) or it may get missed.
+
+If you found a bug in the application:
+Report it on the [Issue Tracker](https://github.com/camalot/droidexplorer/issues)
